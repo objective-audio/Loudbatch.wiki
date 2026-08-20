@@ -1,6 +1,6 @@
 # Loudbatch をはじめよう
 
-[Loudbatch](https://github.com/objective-audio/Loudbatch) は、フォルダに入っている音声ファイルの**大きさ（ラウドネス）**を測り、目標の大きさに揃えて別フォルダへ書き出す道具です。
+[Loudbatch](https://github.com/objective-audio/Loudbatch) は、フォルダに入っている音声ファイルの **大きさ（ラウドネス）** を測り、目標の大きさに揃えて別フォルダへ書き出す道具です。
 
 マウスでボタンを押すアプリではなく、**ターミナル**（文字を入力してコンピュータに指示する画面）から使います。GitHub やターミナルを使ったことがなくても、この Wiki の順に進めれば使えます。
 
