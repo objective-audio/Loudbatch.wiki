@@ -35,4 +35,4 @@
 | **CSV** | Excel や Numbers で開ける表形式のテキストファイル |
 | **ターミナル** | 文字で指示を出す macOS 標準のアプリ |
 
-計測のしくみには [ffmpeg](https://ffmpeg.org/) の `ebur128` を使っています。正規化は、測った値と目標値の差をゲイン（音量の加減）として掛けます。ピークを自動で抑える処理はないため、大きくしすぎると音が割れることがあります。
+計測の既定は [ffmpeg](https://ffmpeg.org/) の `ebur128` です。`--meter` で [pyloudnorm](https://github.com/csteinmetz1/pyloudnorm) や macOS 27 の Music Understanding（`apple`）も選べます。正規化は、測った値と目標値の差をゲイン（音量の加減）として掛けます。ピークを自動で抑える処理はないため、大きくしすぎると音が割れることがあります。
